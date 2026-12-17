@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google" content="notranslate">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='31' fill='%230e252d'/%3E%3Ctext x='32' y='41' font-family='serif' font-size='24' text-anchor='middle' fill='%237dd3fc'%3ENJT%3C/text%3E%3C/svg%3E">
   <title>New Jack Tattoo — Custom Tattoo Studio | Duisburg</title>
   <meta name="description" content="Premium Custom Tattoo Studio im Herzen von Duisburg (Beekstraße 6). Spezialisiert auf Japanese, Black &amp; Grey Realism, Color Realism und Traditional. Jetzt Termin vereinbaren!">
   <meta name="keywords" content="Tattoo Studio Duisburg, Custom Tattoo, Japanese Tattoo, Black and Grey Realism, Color Realism, Traditional Tattoo, Old School, New Jack Tattoo, NRW">
@@ -309,6 +310,23 @@
     .tryon-ctl input[type=range]{accent-color:#4bb3d2}
     #to-share{padding:1rem;border-radius:.9rem;background:#3892ae;color:#fff;font-weight:700;cursor:pointer}
     .tryon-ctl small{color:#94a3b8}
+  
+    .hero-links{display:flex;flex-wrap:wrap;justify-content:center;gap:.75rem 1.5rem;margin-top:1.25rem}
+    .hero-links a{color:#7dd3fc;text-decoration:underline;font-size:.875rem}
+    .hero-links+a{margin-top:1.25rem}
+    .pf-empty{grid-column:1/-1;text-align:center;padding:3rem 1rem;color:#7dd3fc;text-decoration:underline}
+    .gv{max-width:44rem;margin:0 auto;padding:4rem 1.25rem;text-align:center;scroll-margin-top:60px}
+    .gv h2{font-size:clamp(1.8rem,6vw,3rem);color:#fff}
+    .gv p{color:#94a3b8;margin-top:.5rem}
+    .gv-card{position:relative;margin:2rem 0;border-radius:1.25rem;overflow:hidden;box-shadow:0 30px 60px #000c;touch-action:pan-y;transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s}
+    .gv-card canvas{display:block;width:100%}
+    .gv-card::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at var(--mx,25%) var(--my,15%),#bdf2ff38,transparent 45%)}
+    .gv-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:.75rem;margin-top:1rem}
+    .gv-row label{display:flex;flex-direction:column;gap:.3rem;font-size:12px;color:#94a3b8;text-align:left}
+    .gv-row input{background:#050d10;border:1px solid #3892ae88;border-radius:.75rem;padding:.65rem .9rem;color:#fff;font-size:16px;color-scheme:dark;width:11rem}
+    .gv-row button{padding:.75rem 1.2rem;border-radius:999px;border:1px solid #3892ae;color:#e2e8f0;cursor:pointer;font-size:13px}
+    .gv-row .gv-main{background:#3892ae;color:#fff;font-weight:700}
+    .care-cal{margin-top:2.5rem}
   </style>
 </head>
 <body class="antialiased selection:bg-petrol-500 selection:text-white" data-exported="true">
@@ -400,7 +418,7 @@
         <a href="#portfolio" class="px-8 py-4 rounded-full glass hover:bg-petrol-800/60 text-slate-200 font-semibold text-xs sm:text-sm uppercase tracking-[0.2em] transition-all" data-i18n="hero_cta_secondary">Portfolio ansehen</a>
       </div>
 
-      <a href="#tryon" class="mt-5 text-petrol-300 underline text-sm" data-i18n="to_link">Tattoo virtuell anprobieren</a>
+      <div class="hero-links"><a href="#tryon" data-i18n="to_link">Tattoo virtuell anprobieren</a><a href="#voucher" data-i18n="gv_link">Gutschein verschenken</a></div>
 
       <a href="#artists" class="mt-14 text-white/80 hover:text-petrol-300 transition animate-bounce" aria-label="Scroll Down">
         <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
@@ -538,6 +556,7 @@
         </div>
         <div class="flex flex-wrap gap-2" id="portfolio-filters">
           <button onclick="filterPortfolio('all')" data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs uppercase tracking-widest font-semibold bg-petrol-500 text-white transition" data-i18n="filter_all">Alle</button>
+          <button id="f-neo" style="display:none" onclick="filterPortfolio('NeoTraditional')" data-filter="NeoTraditional" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-widest font-semibold glass text-slate-300 hover:text-white transition">Neo-Trad</button>
           <button onclick="filterPortfolio('Japanese')" data-filter="Japanese" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-widest font-semibold glass text-slate-300 hover:text-white transition">Japanese</button>
           <button onclick="filterPortfolio('BlackGreyRealism')" data-filter="BlackGreyRealism" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-widest font-semibold glass text-slate-300 hover:text-white transition">Black &amp; Grey</button>
           <button onclick="filterPortfolio('ColorRealism')" data-filter="ColorRealism" class="filter-btn px-4 py-2 rounded-full text-xs uppercase tracking-widest font-semibold glass text-slate-300 hover:text-white transition">Color</button>
@@ -583,7 +602,7 @@
         </div>
         <h2 class="font-cinzel text-3xl sm:text-5xl font-bold text-white tracking-wider uppercase" data-i18n="reviews_title">Kundenstimmen</h2>
       </div>
-      <a href="https://maps.google.com/?q=Beekstraße+6,+47051+Duisburg" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full glass hover:bg-petrol-800/60 text-xs font-semibold uppercase tracking-wider text-petrol-300 transition w-fit" data-i18n="reviews_cta">
+      <a href="https://www.google.com/maps/search/?api=1&query=New+Jack+Tattoo+Beekstra%C3%9Fe+6+Duisburg" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full glass hover:bg-petrol-800/60 text-xs font-semibold uppercase tracking-wider text-petrol-300 transition w-fit" data-i18n="reviews_cta">
         Alle Bewertungen auf Google →
       </a>
     </div>
@@ -640,6 +659,24 @@
         <button type="button" id="to-share" data-i18n="to_share">Vorschau teilen / speichern</button>
         <small id="to-msg" data-i18n="to_note">Dein Foto bleibt auf deinem Gerät. Die Vorschau ersetzt keine Beratung.</small>
       </div>
+    </div>
+  </section>
+
+  <!-- СЕРТИФИКАТ -->
+  <section id="voucher" class="gv">
+    <h2 class="font-cinzel" data-i18n="gv_title">Tattoo verschenken</h2>
+    <p data-i18n="gv_sub">Gestalte die Vorschau und bestelle den Gutschein per WhatsApp.</p>
+    <p id="gv-left"></p>
+    <div class="gv-card"><canvas id="gv-canvas" width="1200" height="750"></canvas></div>
+    <div class="gv-row">
+      <button type="button" data-sum="50">50 €</button><button type="button" data-sum="100">100 €</button><button type="button" data-sum="200">200 €</button>
+      <label><span data-i18n="gv_amount">Betrag</span><input id="gv-sum" type="number" min="1" value="100"></label>
+      <label><span data-i18n="gv_to">Für</span><input id="gv-to" maxlength="24" value="Alex"></label>
+      <label><span data-i18n="gv_from">Von</span><input id="gv-from" maxlength="24"></label>
+    </div>
+    <div class="gv-row">
+      <button type="button" id="gv-order" class="gv-main" data-i18n="gv_order">Per WhatsApp bestellen</button>
+      <button type="button" id="gv-save" data-i18n="gv_save">Vorschau teilen</button>
     </div>
   </section>
 
@@ -708,7 +745,7 @@
           </div>
 
           <div class="p-4 bg-petrol-800/40 border border-petrol-700/50 rounded-xl text-center">
-            <p class="text-xs text-petrol-300" data-i18n="form_hint">Hinweis: Referenzbilder können Sie direkt im WhatsApp-Chat senden, der sich gleich öffnet.</p>
+            <p class="text-xs text-petrol-300" data-i18n="form_hint">Hinweis: Referenzbilder kannst du direkt im WhatsApp-Chat senden, der sich gleich öffnet.</p>
           </div>
 
           <button type="submit" class="btn-submit-wa">
@@ -795,6 +832,11 @@
           <h3 class="font-cinzel text-xl font-bold text-white" data-i18n="care_3_title">Was du vermeiden solltest</h3>
           <p class="text-slate-300 text-sm leading-relaxed" data-i18n="care_3_desc">Kein Kratzen bei Schuppenbildung! Vermeide direkte Sonne, Solarium, Sauna und Vollbäder für mindestens 3–4 Wochen.</p>
         </div>
+      </div>
+
+      <div class="care-cal gv-row">
+        <label><span data-i18n="ca_title">Wann ist dein Termin?</span><input type="date" id="care-date"></label>
+        <button type="button" id="care-btn" class="gv-main" data-i18n="ca_btn">Pflege-Erinnerungen in den Kalender</button>
       </div>
 
       <div class="mt-12 text-center">
@@ -986,7 +1028,7 @@
         form_placement: "Körperstelle & Größe", form_placement_ph: "Unterarm, ~15 cm",
         tag_forearm: "Unterarm", tag_upperarm: "Oberarm", tag_chest: "Brust / Rücken", tag_leg: "Bein", tag_small: "~5–10 cm", tag_medium: "~15–20 cm", tag_sleeve: "Sleeve / Großprojekt",
         form_message: "Deine Tattoo-Idee", form_msg_ph: "Beschreibe deine Idee, Wunschtermine oder Fragen...",
-        form_hint: "Hinweis: Referenzbilder können Sie direkt im WhatsApp-Chat senden, der sich gleich öffnet.",
+        form_hint: "Hinweis: Referenzbilder kannst du direkt im WhatsApp-Chat senden, der sich gleich öffnet.",
         form_submit: "Anfrage per WhatsApp senden",
         contact_address: "Adresse:", contact_hours_label: "Öffnungszeiten:", contact_hours_val: "Di – Sa: 11:00 – 19:00 Uhr", contact_phone: "Telefon:", contact_maps: "Google Maps",
         status_open: "Studio geöffnet • Komm vorbei", status_closed: "WhatsApp Booking 24/7 aktiv",
@@ -998,7 +1040,7 @@
         wa_quick_msg: "Hallo, ich interessiere mich für ein Tattoo.",
         wa_form_title: "*Neue Tattoo-Anfrage über die Website!*",
         wa_form_name: "Name", wa_form_contact: "Kontakt (Tel/Insta)", wa_form_artist: "Artist", wa_form_style: "Stil", wa_form_size: "Körperstelle & Größe", wa_form_idea: "Idee/Fragen",
-        wa_form_footer: "_Hier können Sie nun Ihre Referenzbilder anhängen!_"
+        wa_form_footer: "_Meine Referenzbilder schicke ich gleich hier im Chat._"
       },
       ru: {
         nav_home: "Главная", nav_artists: "Мастера", nav_portfolio: "Портфолио", nav_studio: "Студия", nav_reviews: "Отзывы", nav_contact: "Контакты", nav_aftercare: "Уход", nav_faq: "Вопросы", nav_menu: "Меню", btn_book_nav: "Запись",
@@ -1047,7 +1089,7 @@
         wa_quick_msg: "Здравствуйте! Я хочу записаться на татуировку / консультацию.",
         wa_form_title: "*Новая заявка с сайта New Jack Tattoo!*",
         wa_form_name: "Имя", wa_form_contact: "Контакт (Тел/Insta)", wa_form_artist: "Мастер", wa_form_style: "Стиль", wa_form_size: "Место и размер", wa_form_idea: "Идея/Вопросы",
-        wa_form_footer: "_Сюда можно прикрепить фото-референсы вашей идеи!_"
+        wa_form_footer: "_Референсы пришлю сюда в чат._"
       },
       en: {
         nav_home: "Home", nav_artists: "Artists", nav_portfolio: "Portfolio", nav_studio: "Studio", nav_reviews: "Reviews", nav_contact: "Contact", nav_aftercare: "Aftercare", nav_faq: "FAQ", nav_menu: "Menu", btn_book_nav: "Book",
@@ -1096,7 +1138,7 @@
         wa_quick_msg: "Hello, I am interested in getting a tattoo.",
         wa_form_title: "*New Tattoo Request via Website!*",
         wa_form_name: "Name", wa_form_contact: "Contact (Phone/Insta)", wa_form_artist: "Artist", wa_form_style: "Style", wa_form_size: "Placement & Size", wa_form_idea: "Idea/Questions",
-        wa_form_footer: "_You can attach your reference images right here!_"
+        wa_form_footer: "_I will send my reference images here in the chat._"
       }
     };
 
@@ -1161,6 +1203,7 @@
       const prevLang = currentLang;
       currentLang = lang;
       localStorage.setItem('njt_lang', lang);
+      document.documentElement.lang = lang;
 
       ['de', 'ru', 'en'].forEach(l => {
         const btn = document.getElementById('lang-' + l);
@@ -1426,7 +1469,8 @@
         Japanese: 'Japanese',
         BlackGreyRealism: 'Black & Grey Realism',
         ColorRealism: 'Color Realism',
-        Traditional: 'Traditional'
+        Traditional: 'Traditional',
+        NeoTraditional: 'Neo-Traditional / Fine Line'
       };
 
       fetch('/data.json')
@@ -1455,7 +1499,12 @@
           });
           if (currentFilter !== 'all') filterPortfolio(currentFilter);
         })
-        .catch(() => {});
+        .catch(() => {})
+        .finally(() => {
+          const g = document.getElementById('portfolio-grid');
+          if (g.querySelector('[data-style="NeoTraditional"]')) document.getElementById('f-neo').style.display = '';
+          if (!g.children.length) g.innerHTML = '<a class="pf-empty" href="https://www.instagram.com/newjacktattoo/" target="_blank" rel="noopener" data-i18n="pf_empty">' + i18n[currentLang].pf_empty + '</a>';
+        });
 });
   </script>
 
@@ -1539,6 +1588,97 @@
 
     document.fonts.load('100px "Great Vibes"').then(draw, draw);
     draw();
+  })();
+  </script>
+  <script>
+  (() => {
+    const T = {
+      de: ['Tattoo verschenken','Gestalte die Vorschau und bestelle den Gutschein per WhatsApp.','Betrag','Für','Von','Per WhatsApp bestellen','Vorschau teilen','Tage bis Heiligabend','Gutschein','VORSCHAU','Hallo! Ich möchte einen Gutschein bestellen.','Gutschein verschenken','Wann ist dein Termin?','Pflege-Erinnerungen in den Kalender','Alles gut verheilt?','Wenn du zufrieden bist, freuen wir uns über deine Google-Bewertung:','Unsere Arbeiten findest du auf Instagram'],
+      ru: ['Подари татуировку','Оформи превью и закажи сертификат в WhatsApp.','Сумма','Кому','От кого','Заказать в WhatsApp','Поделиться превью','Дней до 24 декабря','Gutschein','ОБРАЗЕЦ','Здравствуйте! Хочу заказать подарочный сертификат.','Подарить сертификат','Когда у тебя сеанс?','Напоминания об уходе в календарь','Всё хорошо зажило?','Если всё понравилось, будем рады отзыву в Google:','Наши работы смотри в Instagram'],
+      en: ['Give a tattoo','Design the preview and order the voucher via WhatsApp.','Amount','For','From','Order via WhatsApp','Share preview','Days until Christmas Eve','Gift voucher','SAMPLE','Hello! I would like to order a gift voucher.','Give a voucher','When is your session?','Add aftercare reminders to calendar','Healed well?','If you are happy, we would love your Google review:','See our work on Instagram']
+    };
+    const keys = 'gv_title gv_sub gv_amount gv_to gv_from gv_order gv_save gv_left gv_word gv_sample gv_msg gv_link ca_title ca_btn ca_rev ca_rev_text pf_empty'.split(' ');
+    Object.keys(T).forEach(l => keys.forEach((k, i) => i18n[l][k] = T[l][i]));
+
+    const $ = id => document.getElementById(id);
+    const c = $('gv-canvas'), x = c.getContext('2d');
+    const val = () => ({ d: i18n[currentLang], sum: $('gv-sum').value || 100, to: $('gv-to').value, from: $('gv-from').value });
+    const text = (t, y, size, color, font = 'Cinzel') => {
+      x.font = size + 'px "' + font + '", serif'; x.fillStyle = color; x.textAlign = 'center'; x.fillText(t, 600, y, 1040);
+    };
+
+    function draw() {
+      const { d, sum, to, from } = val();
+      const g = x.createRadialGradient(900, 0, 50, 600, 400, 900);
+      g.addColorStop(0, '#1d5163'); g.addColorStop(1, '#050d10');
+      x.fillStyle = g; x.fillRect(0, 0, 1200, 750);
+      x.strokeStyle = '#4bb3d2'; x.lineWidth = 3; x.strokeRect(30, 30, 1140, 690);
+      x.lineWidth = 1; x.strokeRect(44, 44, 1112, 662);
+      text('New Jack', 200, 150, '#fff', 'Great Vibes');
+      text(d.gv_word, 290, 46, '#7dd3fc');
+      text(sum + ' €', 465, 150, '#fff');
+      if (to) text(d.gv_to + ': ' + to, 565, 44, '#e2e8f0');
+      if (from) text(d.gv_from + ': ' + from, 620, 34, '#94a3b8');
+      text('Beekstraße 6, Duisburg', 680, 28, '#7dd3fc');
+      x.save(); x.translate(600, 375); x.rotate(-.45); x.globalAlpha = .13;
+      x.font = '190px serif'; x.fillStyle = '#fff'; x.textAlign = 'center'; x.fillText(d.gv_sample, 0, 60, 1100); x.restore();
+
+      const now = new Date();
+      const left = Math.round((new Date(now.getFullYear(), 11, 24) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
+      $('gv-left').textContent = now.getMonth() === 11 && left > 0 ? d.gv_left + ': ' + left : '';
+    }
+
+    ['gv-sum', 'gv-to', 'gv-from'].forEach(id => $(id).oninput = draw);
+    document.querySelectorAll('[data-sum]').forEach(b => b.onclick = () => { $('gv-sum').value = b.dataset.sum; draw(); });
+    ['de', 'ru', 'en'].forEach(l => $('lang-' + l).addEventListener('click', draw));
+
+    const card = c.parentElement;
+    card.onpointermove = e => {
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const r = card.getBoundingClientRect(), a = (e.clientX - r.left) / r.width, b = (e.clientY - r.top) / r.height;
+      card.style.setProperty('--ry', (a - .5) * 14 + 'deg');
+      card.style.setProperty('--rx', (.5 - b) * 14 + 'deg');
+      card.style.setProperty('--mx', a * 100 + '%');
+      card.style.setProperty('--my', b * 100 + '%');
+    };
+    card.onpointerleave = card.onpointercancel = () => card.removeAttribute('style');
+
+    function download(blob, name) {
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob); a.download = name; a.click();
+    }
+    $('gv-order').onclick = () => {
+      const { d, sum, to, from } = val();
+      const msg = `${d.gv_msg}\n${d.gv_amount}: ${sum} €\n${d.gv_to}: ${to}\n${d.gv_from}: ${from}`;
+      location.href = 'https://wa.me/4917632460273?text=' + encodeURIComponent(msg);
+    };
+    $('gv-save').onclick = () => c.toBlob(async blob => {
+      const file = new File([blob], 'gutschein-vorschau.png', { type: 'image/png' });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        try { await navigator.share({ files: [file] }); } catch (e) {}
+      } else download(blob, file.name);
+    });
+
+    $('care-btn').onclick = () => {
+      const v = $('care-date').value;
+      if (!v) return $('care-date').focus();
+      const d = i18n[currentLang];
+      const esc = t => t.replace(/([,;])/g, '\\$1');
+      const day = date => date.getFullYear() + String(date.getMonth() + 1).padStart(2, '0') + String(date.getDate()).padStart(2, '0');
+      const events = [[1, d.care_1_title, d.care_1_desc], [3, d.care_2_title, d.care_2_desc], [7, d.care_3_title, d.care_3_desc], [30, d.ca_rev, d.ca_rev_text + ' https://www.google.com/maps/search/?api=1&query=New+Jack+Tattoo+Beekstra%C3%9Fe+6+Duisburg']];
+      const lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//New Jack Tattoo//Aftercare//DE'];
+      events.forEach(([n, title, desc]) => {
+        const date = new Date(v + 'T12:00'); date.setDate(date.getDate() + n);
+        lines.push('BEGIN:VEVENT', `UID:njt-${v}-${n}@newjacktattoo.de`, `DTSTAMP:${day(new Date())}T000000Z`, `DTSTART;VALUE=DATE:${day(date)}`, 'SUMMARY:' + esc('Tattoo: ' + title), 'DESCRIPTION:' + esc(desc), 'END:VEVENT');
+      });
+      lines.push('END:VCALENDAR');
+      download(new Blob([lines.join('\r\n')], { type: 'text/calendar' }), 'tattoo-pflege.ics');
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      draw();
+      Promise.all(['150px "Great Vibes"', '46px Cinzel'].map(f => document.fonts.load(f))).then(draw, draw);
+    });
   })();
   </script>
 </body>
